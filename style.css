@@ -231,6 +231,35 @@ padding: 10px;
 
 
 
+#menu_petrole{
+    position:fixed;
+    top: 0px;
+    left:-220px;
+    width: 140px;
+    height: 600px;
+    background-color: #EDE3D2;
+    transition:left 0.3s;
+    padding-top:25px;
+}
+
+#menu_petrole a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+#menu_petrole a:hover{ /* quand on passe au dessus des liens */
+    background-color:white;
+    color: black;
+}
+
+#menu_contenu:hover #menu_petrole {
+    left: 0; /* ramène le menu au début de l'écran */
+}
+
+
+
+
 #bouton_menu_noir{  /* propriétés du bouton hamburger */
     font-size :40px;
     padding:8px; /* modifie les marge du bouton en haut et à gauche */
@@ -301,7 +330,7 @@ left : 450px;
 }
 
 .premiere{
-    background-color:#C3ECF7 ;
+    background-color:#C3ECF7;
 }
 
 .deuxieme{
@@ -310,6 +339,10 @@ left : 450px;
 
 .troisieme{
     background-color: #15ACCD;
+}
+
+.quatrieme{
+background-color:#F8D9CC;
 }
 
 .introduction {
@@ -349,6 +382,11 @@ p{
   text-align: center;
   margin: 1px 40px 1px;
   
+}
+
+.taille_texte {
+    font-size:0.75rem;
+    color: white;
 }
 
 .texte_centre{
@@ -659,7 +697,7 @@ body{
 }
 
 .bord_rose{
-    background-color: #F2547D;
+    background-color: #082F38;
     width:320px;
     position:relative;
     padding: 16px;
@@ -684,14 +722,14 @@ body{
 
 
 .bord_rose_haut{
-    background-color: #F2547D;
+    background-color: #082F38;
     width:320px;
     padding: 16px;
 }
 
 
 .bord_rose_trois_quart{
-    background-color: #F2547D;
+    background-color: #082F38;
     width:320px;
     padding: 16px;
 } 

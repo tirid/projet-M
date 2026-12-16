@@ -320,14 +320,13 @@ top:1px; /* positionne le titre h1*/
 left : 450px;
 }
 
-.vrai_logo{ /* permet de fixer l'image */
+.vrai_logo{
     position: fixed;
     top: 8px;
-    left: 1158px;
+    right: 10px;
     z-index:10;
-
-
 }
+
 
 .premiere{
     background-color:#C3ECF7;
@@ -373,6 +372,7 @@ background-color:#F8D9CC;
 }
 
 p{
+    
     font-family: "Lobster", cursive;
     line-height:1.7;
     
@@ -983,6 +983,8 @@ img{
      z-index:100;
     
 }
+
+
 
 
    
